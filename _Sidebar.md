@@ -1,7 +1,7 @@
 [[Home]]
 
 # Official Ploopy Kit Assembly
-[[Ploopy Trackball Kit Assembly]]
+[[Ploopy Mini Trackball Kit Assembly]]
 
 # Appendices
 [[Appendix A: Printed circuit boards]]
