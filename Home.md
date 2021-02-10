@@ -4,4 +4,4 @@ So, you want to build a Ploopy Trackball, eh? Or, maybe you want to replace some
 
 **Looking to purchase a kit with everything you need to build a Ploopy Mini Trackball?** --> [Check out the Ploopy store](https://www.ploopy.co/shop/trackball/2).
 
-**Building a Ploopy Mini Trackball from scratch?** --> Get started by going to [[1. Introduction]].
+**Building a Ploopy Mini Trackball from scratch?** --> Get started by going to [[Appendix A: Printed circuit boards]].
