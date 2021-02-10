@@ -233,8 +233,6 @@ Prepare the following components:
 - 3x roller bearing
 - 3x roller bearing dowel
 
-The bearing press comes in official Ploopy kits only.
-
 ## Step X: Insert roller bearing and roller bearing dowel into bearing press jig
 ![](https://lh3.googleusercontent.com/pw/ACtC-3fRT6fulgpn47hSmfqh7kCG2iNbNzv_x9CD6Zf1nxVRncDQu5ytk1cDuZFMIYnj_wwY0HwsVe3UukCv6-x9x2GiOXHWvwtCeBj57Src-WgTk7csrvDrtiUCFy6ahzs6LfD9mK1mJ34lM7AamE3TEte2=s969-no?authuser=0)
 
