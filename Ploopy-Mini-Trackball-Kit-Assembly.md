@@ -207,8 +207,13 @@ Prepare the following components:
 
 - Base
 - Top
+- ADNS-5050 sensor optic
 - 4x screw
 - 4x friction pads
+
+## Step X: Place ADNS-5050 sensor optic on printed circuit board
+
+**TODO photo of sensor optic placed down
 
 ## Step X: Place top onto base
 
