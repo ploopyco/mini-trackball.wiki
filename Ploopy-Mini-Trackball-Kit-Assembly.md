@@ -203,7 +203,7 @@ Take a look at the Scroll Wheel Holder Holder from above. It should be flush wit
 
 ## Step 21: Prepare the Buttons
 
-![base with buttons](https://lh3.googleusercontent.com/pw/ACtC-3cCRmP1wkdNh0uTAZQvgf1647nfaIRfc4LU1IH7oGC1b4lxAHCjKOPyC9n-Lai3ydSUYIB4aNuKaEj_vwE8FN0PGA7Ggo9chiQbQk9liWZ3gR96wTHSgjII8I5ATImmo1RJtOIzSYAlvCPE686W8grf=w1292-h969-no?authuser=0)
+<INSERT image of buttons, mostly assembled body WITHOUT the PCB scroll wheel holder.>
 
 Prepare the following components:
 
