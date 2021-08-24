@@ -2,6 +2,6 @@ So, you want to build a Ploopy Mini Trackball, eh? Or, maybe you want to replace
 
 **Bought a kit and itching to get it built?** --> Get started by going to [[Ploopy Mini Trackball Kit Assembly]].
 
-**Looking to purchase a kit with everything you need to build a Ploopy Mini Trackball?** --> [Check out the Ploopy store](https://www.ploopy.co/shop/mini-trackball-category/6?page=1&limit=60&sort_by=popularity_score&sort_order=desc).
+**Looking to purchase a kit with everything you need to build a Ploopy Mini Trackball?** --> [Check out the Ploopy store](https://ploopy.co/product-category/trackball/mini/).
 
 **Building a Ploopy Mini Trackball from scratch?** --> Get started by going to [[Appendix A: Printed circuit boards]].
