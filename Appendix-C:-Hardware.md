@@ -77,4 +77,4 @@ Here are the critical specifications:
 
 ## Snooker ball
 
-We use 1.5-inch diameter (38.10mm) miniature snooker balls. Any ball between 47.60mm and 38.30mm will work.
+We use 1.5-inch diameter (38.10mm) miniature snooker balls. Any ball between 37.60mm and 38.30mm will work.
